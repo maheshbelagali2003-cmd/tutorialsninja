@@ -1,0 +1,107 @@
+2025-10-28 10:36:04 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\n\eclipse-workspace\tutorialninj_octo21\datadriventest.xml
+
+2025-10-28 10:36:05 WARN  VersionDetector:423 - Error reading commands.properties, using local instead
+2025-10-28 10:36:07 INFO  WebDriverManager:1268 - Using chromedriver 141.0.7390.122 (resolved driver for Chrome 141)
+2025-10-28 10:36:07 INFO  WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\n\.cache\selenium\chromedriver\win64\141.0.7390.122\chromedriver.exe
+2025-10-28 10:36:35 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\n\eclipse-workspace\tutorialninj_octo21\datadriventest.xml
+
+2025-10-28 10:36:37 INFO  WebDriverManager:1268 - Using chromedriver 141.0.7390.122 (resolved driver for Chrome 141)
+2025-10-28 10:36:37 INFO  WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\n\.cache\selenium\chromedriver\win64\141.0.7390.122\chromedriver.exe
+2025-10-28 10:37:45 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\n\eclipse-workspace\tutorialninj_octo21\datadriventest.xml
+
+2025-10-28 10:37:47 INFO  WebDriverManager:1268 - Using chromedriver 141.0.7390.122 (resolved driver for Chrome 141)
+2025-10-28 10:37:47 INFO  WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\n\.cache\selenium\chromedriver\win64\141.0.7390.122\chromedriver.exe
+2025-10-28 10:43:29 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\n\eclipse-workspace\tutorialninj_octo21\datadriventest.xml
+
+2025-10-28 10:43:30 INFO  WebDriverManager:1268 - Using chromedriver 141.0.7390.122 (resolved driver for Chrome 141)
+2025-10-28 10:43:30 INFO  WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\n\.cache\selenium\chromedriver\win64\141.0.7390.122\chromedriver.exe
+2025-10-28 10:44:00 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\n\eclipse-workspace\tutorialninj_octo21\datadriventest.xml
+
+2025-10-28 10:44:02 INFO  WebDriverManager:1268 - Using chromedriver 141.0.7390.122 (resolved driver for Chrome 141)
+2025-10-28 10:44:02 INFO  WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\n\.cache\selenium\chromedriver\win64\141.0.7390.122\chromedriver.exe
+2025-10-28 10:49:53 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\n\eclipse-workspace\tutorialninj_octo21\datadriventest.xml
+
+2025-10-28 10:49:55 INFO  WebDriverManager:1268 - Using chromedriver 141.0.7390.122 (resolved driver for Chrome 141)
+2025-10-28 10:49:55 INFO  WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\n\.cache\selenium\chromedriver\win64\141.0.7390.122\chromedriver.exe
+2025-10-28 10:50:52 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-28 10:50:53 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-10-28 10:50:53 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-28 10:50:53 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-28 10:50:53 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-28 10:50:53 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-28 10:50:53 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-28 10:50:53 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-28 10:50:53 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+2025-10-28 10:50:53 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 5 ms.
+2025-10-28 10:50:53 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-28 10:50:53 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-28 10:50:53 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-28 10:50:53 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-28 10:50:53 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-28 10:50:53 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-28 10:50:53 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-28 10:50:53 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-28 10:50:53 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-28 10:50:53 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-28 10:50:53 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-28 10:50:53 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-28 10:50:53 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-28 10:50:53 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-28 10:50:53 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-10-28 10:50:53 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-28 10:50:53 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-28 10:50:53 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-28 10:50:53 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-28 10:50:53 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-28 10:50:53 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\n\AppData\Local\Temp\testng-eclipse--667358381\testng-customsuite.xml
+
+2025-10-28 10:50:53 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 5 ms.
+2025-10-28 10:50:53 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.SuiteHTMLReporter@35fe2125: 23 ms
+2025-10-28 10:50:53 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@b672aa8: 42 ms
+2025-10-28 10:50:53 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@b91d8c4: 9 ms
+2025-10-28 10:50:53 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@66ea1466: 11 ms
+2025-10-28 10:50:53 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@724f138e: 6 ms
+2025-10-28 10:50:53 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@2c715e84: 6 ms
+2025-10-28 10:50:53 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@47428937: 0 ms
+2025-10-28 10:51:15 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\n\eclipse-workspace\tutorialninj_octo21\crossbrowsertest.xml
+
+2025-10-28 10:51:16 INFO  WebDriverManager:1268 - Using chromedriver 141.0.7390.122 (resolved driver for Chrome 141)
+2025-10-28 10:51:16 INFO  WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\n\.cache\selenium\chromedriver\win64\141.0.7390.122\chromedriver.exe
+2025-10-28 10:51:22 INFO  TC_001_ragistor:13 - ***** Starting TC_001_registor  ****
+2025-10-28 10:51:23 INFO  TC_001_ragistor:18 - ***** Entering all the data  ****
+2025-10-28 10:51:29 INFO  TC_001_ragistor:30 - ***** Closing TC_001_registor  ****
+2025-10-28 10:51:30 INFO  WebDriverManager:1268 - Using chromedriver 141.0.7390.122 (resolved driver for Chrome 141)
+2025-10-28 10:51:30 INFO  WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\n\.cache\selenium\chromedriver\win64\141.0.7390.122\chromedriver.exe
+2025-10-28 10:52:57 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\n\eclipse-workspace\tutorialninj_octo21\datadriventest.xml
+
+2025-10-28 10:52:59 INFO  WebDriverManager:1268 - Using chromedriver 141.0.7390.122 (resolved driver for Chrome 141)
+2025-10-28 10:52:59 INFO  WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\n\.cache\selenium\chromedriver\win64\141.0.7390.122\chromedriver.exe
+2025-10-28 10:57:14 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\n\eclipse-workspace\tutorialninj_octo21\datadriventest.xml
+
+2025-10-28 10:57:15 INFO  WebDriverManager:1268 - Using chromedriver 141.0.7390.122 (resolved driver for Chrome 141)
+2025-10-28 10:57:15 INFO  WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\n\.cache\selenium\chromedriver\win64\141.0.7390.122\chromedriver.exe
+2025-10-28 10:58:29 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\n\eclipse-workspace\tutorialninj_octo21\datadriventest.xml
+
+2025-10-28 10:58:30 INFO  WebDriverManager:1268 - Using chromedriver 141.0.7390.122 (resolved driver for Chrome 141)
+2025-10-28 10:58:30 INFO  WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\n\.cache\selenium\chromedriver\win64\141.0.7390.122\chromedriver.exe
+2025-10-28 11:06:42 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\n\eclipse-workspace\tutorialninj_octo21\datadriventest.xml
+
+2025-10-28 11:06:43 INFO  WebDriverManager:1268 - Using chromedriver 141.0.7390.122 (resolved driver for Chrome 141)
+2025-10-28 11:06:43 INFO  WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\n\.cache\selenium\chromedriver\win64\141.0.7390.122\chromedriver.exe
+2025-10-28 11:47:40 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\n\eclipse-workspace\tutorialninj_octo21\datadriventest.xml
+
+2025-10-28 11:47:44 INFO  WebDriverManager:1268 - Using chromedriver 141.0.7390.122 (resolved driver for Chrome 141)
+2025-10-28 11:47:44 INFO  WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\n\.cache\selenium\chromedriver\win64\141.0.7390.122\chromedriver.exe
